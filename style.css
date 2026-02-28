@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1a0f0a, #2a1a0f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    background: #8b7d6b;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    border: 5px solid #c9a87c;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #ffd700;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.game-header h1 {
+    font-size: 24px;
+    letter-spacing: 2px;
+    background: linear-gradient(45deg, #ffd700, #ff8c00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.health-bar {
+    width: 200px;
+    height: 20px;
+    background: #4a0404;
+    border: 2px solid #c9a87c;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.health-fill {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff4444, #ff0000);
+    transition: width 0.3s;
+}
+
+.score {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px #000;
+}
+
+#gameCanvas {
+    border: 5px solid #c9a87c;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #87CEEB 0%, #87CEEB 60%, #8B4513 60%, #8B4513 100%);
+    cursor: none;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding: 10px;
+    background: #5d4a36;
+    border-radius: 10px;
+    border: 2px solid #c9a87c;
+}
+
+.control-keys {
+    display: flex;
+    gap: 15px;
+    color: #ffd700;
+    font-weight: bold;
+    text-shadow: 1px 1px #000;
+}
+
+.control-keys span {
+    padding: 5px 10px;
+    background: #3a2c1f;
+    border-radius: 5px;
+    border: 1px solid #c9a87c;
+}
+
+#startBtn {
+    background: linear-gradient(45deg, #ffd700, #ff8c00);
+    color: #000;
+    border: none;
+    padding: 10px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    border: 2px solid #fff;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#startBtn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ffd700;
+}
