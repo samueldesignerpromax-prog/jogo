@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚔️ REI CONQUISTADOR - GRÉCIA ANTIGA ⚔️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>⚡ REI DOS DEUSES ⚡</h1>
+            <div class="stats">
+                <div class="health-bar">
+                    <div class="health-fill" id="health"></div>
+                </div>
+                <div class="score">🏆 CONQUISTAS: <span id="score">0</span></div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+        <div class="controls">
+            <div class="control-keys">
+                <span>⬆️ PULAR</span>
+                <span>⬅️ ➡️ ANDAR</span>
+                <span>␣ ESPADA</span>
+                <span>Z GIRO MORTAL</span>
+                <span>C QUEDA DIVINA</span>
+            </div>
+            <button id="startBtn">⚔️ INICIAR JORNADA ⚔️</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music/epic-music.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="introVoice">
+        <source src="assets/sounds/intro.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
